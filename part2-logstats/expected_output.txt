@@ -1,0 +1,4 @@
+INFO     4
+ERROR    2
+DEBUG    1
+WARNING  1
